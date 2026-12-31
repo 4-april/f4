@@ -1016,6 +1016,13 @@
   },
   {
     "level": "0",
+    "title": "ccc [another]",
+    "artist": "nebulaimako",
+    "md5": "dc09445ee7e8ecc48f571afd7175e5fb",
+    "sha256": "6254900c76eb603cc733e9eff83e6612208b3775f71f5b832d16e0d9c44cd079"
+  },
+  {
+    "level": "0",
     "title": "Chealsea Story -リア充したい-",
     "artist": "azu / obj.siokaze",
     "md5": "1cddb1bd74ca815cf8bcb4e1b84df82d",
@@ -1121,6 +1128,13 @@
   },
   {
     "level": "0",
+    "title": "DΞLTA",
+    "artist": "Reanisz",
+    "md5": "b998e5f73d9d12c26982f1283a4c565b",
+    "sha256": "5e8cbc7cb048e8d5d72e33db3880d01a7e6748c5268826776a36c93b79212915"
+  },
+  {
+    "level": "0",
     "title": "EaRtH ShAkEr [ANOTHER]",
     "artist": "Bestie x kyonoshii",
     "md5": "14c6e85f53a8b1c9ca12245973701665",
@@ -1205,6 +1219,13 @@
   },
   {
     "level": "0",
+    "title": "fortune [SP ANOTHER]",
+    "artist": "inaharu obj:uzrpy",
+    "md5": "155a6b68fd45e844d9085406c0175293",
+    "sha256": "d9435d50097a29242587420f4567943eefa5bb5d6ec49b313b84f7fdef269f35"
+  },
+  {
+    "level": "0",
     "title": "fragile crystal [ANOTHER]",
     "artist": "Arch/movie: Reku",
     "md5": "1fff659589cb9cfb2414933b3589d47a",
@@ -1244,6 +1265,13 @@
     "artist": "naotyu- / vese",
     "md5": "5f107e04b6ee27df10f9a99af5cc773f",
     "sha256": "efa857ddd72a7d177c94459fafcc35c43dbb5a3dbb292c54ec324de339854c34"
+  },
+  {
+    "level": "0",
+    "title": "H Y P E R L O V E [another]",
+    "artist": "nebulaimako",
+    "md5": "04a55594c085bf8071cc5096542d6ced",
+    "sha256": "1f681bfc651618ee53df1b3f42d5755dcff2f14bb54f10e834fade0810eed7c7"
   },
   {
     "level": "0",
@@ -1415,10 +1443,24 @@
   },
   {
     "level": "0",
+    "title": "Neon Satellite [SP ANOTHER]",
+    "artist": "こふ",
+    "md5": "5353ecb3332a74c1f55ae2b29b8b9336",
+    "sha256": "8bb565cae084d90083e565e6457529035ea656c1deceb3d089757f65f99f9c26"
+  },
+  {
+    "level": "0",
     "title": "Neon。Termination [SP Terminator]",
     "artist": "Trina Lydia vs. ElectroLYTE",
     "md5": "f9056be84d0daa60c1ecb100b06d8809",
     "sha256": "eece8b769c0b11f53ac9b82af3caee8b1a5ced34955d7f7dbd954b6b3500dd36"
+  },
+  {
+    "level": "0",
+    "title": "new old MASSIVE [7KEY Another]",
+    "artist": "えびです",
+    "md5": "39477acfeeb97751bf34c39a27b183cf",
+    "sha256": "ae89da98cd45c9fed421403251b1bd6f6d62ff4e7e68438ac694779f45a76c55"
   },
   {
     "level": "0",
@@ -1559,6 +1601,13 @@
     "artist": "jet:tones",
     "md5": "8057c8da5be1bd586ae0a6ca68de2c9a",
     "sha256": "24c6fe56b63b177ef459acc49e4dc855c43a7d9e156f1775e49680a4949fbf51"
+  },
+  {
+    "level": "0",
+    "title": "ruinz [A]",
+    "artist": "Arkplot",
+    "md5": "b6772e0c655c5b7cf5bc4256934c37d2",
+    "sha256": "85d17face3f2e287d6b5b31bd541616d324c795afa37c3abd1e60e601ca89cc8"
   },
   {
     "level": "0",
@@ -1709,6 +1758,13 @@
   },
   {
     "level": "0",
+    "title": "WATCH OUT feat.重音テト [another]",
+    "artist": "nebulaimako vs PRAYROOM",
+    "md5": "8f1d7a9a17ede0b8779966b94006a7fb",
+    "sha256": "a26f25c88f505772f890718a101ac5809a436c2344fbb98a9b96792a5883af13"
+  },
+  {
+    "level": "0",
     "title": "White Spark",
     "artist": "kitsunet",
     "md5": "df61fb2ae8d5a74be9d697f5a662a142",
@@ -1734,6 +1790,13 @@
     "artist": "RQ",
     "md5": "229c4eb12ab70784bfd9b0aabc19ea83",
     "sha256": "c12dc8bae1e176c7ae53e2a4ca0e905bf92071efeefa398f80b20302bcadb1ad"
+  },
+  {
+    "level": "0",
+    "title": "yent [another]",
+    "artist": "nebulaimako",
+    "md5": "c88f68207d3a3b64f73afb573f982f35",
+    "sha256": "fde8436c9f1f15a56e7ce9f89053896a9a6d52dfc4d1521f49ac174f115aea2e"
   },
   {
     "level": "0",
@@ -1783,6 +1846,13 @@
     "artist": "Kikuo",
     "md5": "65598b159513905a8085adf5794b245c",
     "sha256": "b9204f0c24ea32fcacb6326d3034f1b61826f787030d7e82450a9a24e39a0517"
+  },
+  {
+    "level": "0",
+    "title": "えがくLIMBO [another]",
+    "artist": "PRAYROOM",
+    "md5": "3bf09283ea995791e4a0da33babd7853",
+    "sha256": "cda2b5355d7665aba3f03fef62b8eccdc86394dc17afe8c2dc5e925ebe518a9c"
   },
   {
     "level": "0",
@@ -2528,6 +2598,13 @@
   },
   {
     "level": "1",
+    "title": "Spaceship [SP INSANE]",
+    "artist": "Yossshy",
+    "md5": "a4f4288b9d58ee57eb6d848908507113",
+    "sha256": "06d02edacd46230e022ae54a70add0cdd09e2ed1a0092c697e3ff8cb24797bc7"
+  },
+  {
+    "level": "1",
     "title": "SPARTA",
     "artist": "牧野",
     "md5": "0f25ffbe47adc9eba032ebe981d60701",
@@ -3249,6 +3326,13 @@
   },
   {
     "level": "2",
+    "title": "Kill Dream With Your Killer Tune [SP ANOTHER]",
+    "artist": "ebideath vs PRAYROOM",
+    "md5": "a0e68019000f06687ba9c791d2dee2a1",
+    "sha256": "0cad28582a4d2d8f6825ed2e755099fd8918b3d52fca3a1effe5579e87d92b7e"
+  },
+  {
+    "level": "2",
     "title": "kindly breeze [ELITHER]",
     "artist": "mo_no_chrome feat.Salita / obj:ELIGOS",
     "md5": "27b11d9858364cbc87459e6099403d6a",
@@ -3309,6 +3393,13 @@
     "artist": "utubo",
     "md5": "1f4cce3602ada1bb245f7af2125a2a77",
     "sha256": "fa45dc655e6fe0aca0408f96152ce54134a7fc42feab7cb30de4aeb210b9499d"
+  },
+  {
+    "level": "2",
+    "title": "Neon Satellite [SP INSANE]",
+    "artist": "こふ",
+    "md5": "2ae0069d73cf4b3bb3b37f5a86555b2b",
+    "sha256": "886a6a17cd52211c5d51744c73cc5b18f3a4da4a357c1394a20eaf345bc0cb79"
   },
   {
     "level": "2",
@@ -3757,6 +3848,13 @@
     "artist": "mossari feat.TEA",
     "md5": "47be7742bce112a93b87a039c14e759b",
     "sha256": "f910909bd44f8ae1b4f55557e712e023794e1dc7d9071a6958266a24ec6a3ac2"
+  },
+  {
+    "level": "2",
+    "title": "熱帯夜の祭り [ADVANCED 7K]",
+    "artist": "Pica X M2U",
+    "md5": "dd30cc13a44bfb68881af10f1730a883",
+    "sha256": "d3fe4cf798da531f86270e1846870254d0413cab84749bf5131a5e385618c9b0"
   },
   {
     "level": "2",
@@ -8484,154 +8582,161 @@
     "sha256": "68ba75480e70b6665558c8c6e0357c0a38c06f80549d381c5f1742b6e375ba5c"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "Bedd to Dedd #Verticalized",
     "artist": "Nakaiankow",
     "md5": "2f45eb2ed044a68a1b790e47ac393851",
     "sha256": "ae661cdba927d804b1505962229ea5f80a14d31fac1a4e7eab9dcb6fbd36b74e"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "Dandelion Sparkle!! [RUSH]",
     "artist": "p_d/Artwork : ふりっと★",
     "md5": "7549325cb963f09b1623956fe9e7f107",
     "sha256": "5a557db1106a56b2c5677502fbfc0633d549da6fbaaff9a58704de90e6adcb0f"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "Fairy Christmas [White EVE]",
     "artist": "Est feat.MIYU",
     "md5": "e8f62dc63e4191884715c8597fbeb13c",
     "sha256": "ed27111b09d43fe6aeac0d4ae33e9d6073c19732d99f426fc02bacf1967faabd"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "Full of Tears -EX-",
     "artist": "Sentire/さ",
     "md5": "ff40f8cd9bf1e2542c386a5600f2dc00",
     "sha256": "c9a9d3936ba480f6350fb93632359320a206dd9c858bb81117873a237759feb9"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "H.S : Hadron Strike [fk7]",
     "artist": "zest:rave/obj_蒲焼さん太郎",
     "md5": "e7d96e46bef4bcc50adebebb20b76b21",
     "sha256": "0c6ee6d3136475a16bc5cf5492de447b26c25a539d66654a7f3bc53c526673da"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "ice valley \"beyond the searoad\" [Tetris]",
     "artist": "maki obj.Snow",
     "md5": "25cb16fce11e0330b14f9e8a73fbdd17",
     "sha256": "93bb10af2018a85109bd29f8aa2bf1683cadc696d8319cdf3444416daa8a97df"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "Mercury [Black]",
     "artist": "nmk",
     "md5": "bb0f161e3a6c3c401a4fb41a63d77439",
     "sha256": "cb65f4a9341b999b8b0f57c28df225bade5ad0e960bdb8fb9c7520224f141b0f"
   },
   {
-    "level": "9",
+    "level": "9～",
+    "title": "Neon Satellite [SP VANGUARD]",
+    "artist": "こふ",
+    "md5": "8c7b8a60f3e6ba9f6d9c7d701c422f04",
+    "sha256": "bdbaa2e51956302135c87db009c81fc34cc8a85c45bce3a8a71dda452cd2a648"
+  },
+  {
+    "level": "9～",
     "title": "Once in my life [Ecchither]",
     "artist": "Manaka Takane feat.Nananaon / obj:Ecchi",
     "md5": "5cb769601d456ca3dbe7ad75f7cd191f",
     "sha256": "f3a915d318e1ff4db5548a045caf16a48d9ad30d50040a5126690950f39d714c"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "PENOMBRE feat.Ai Hisano [INTENSE 7K]",
     "artist": "etowa,Ai Hisano",
     "md5": "20a5f018827d58f8205b67db502124d1",
     "sha256": "f168a7a260bb7c6ec7ba774142eb058667da2715cedf8b9a5c61ee037e4aa69f"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "phantom-tears [MANIAC]",
     "artist": "ridis(Rai)",
     "md5": "90c9690bea614ef7583562c561184433",
     "sha256": "f8d7729fa7bd7dbb6a45c8e89d8519f333bfbdaee509ad6d1990036129a56615"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "SquashMusic.meme [無量空処]",
     "artist": "SZAN",
     "md5": "88089ba53eb94b39d2bd196bcdd48575",
     "sha256": "035586a7384dc189e5a6ad11aab0a7a3f69cd4f2355431f7a4ff3418e4d8e4f8"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "The God Who Betrays The Divine",
     "artist": "DJKurara VS Takuya Namba",
     "md5": "edb98d54068452a3179cbbd31162e3a6",
     "sha256": "53ab7cde1ee735c62874860945444afb903122b7981d925534c869d14af328b9"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "The Island of Albatross [AHOTHER+]",
     "artist": "anubasu-anubasu",
     "md5": "7e885e180d197c5b22227265b11f9407",
     "sha256": "de2b78b4417c5c8843b2b79ca689a9926defdeea5b006097aeed759cb499cd22"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "underwater sunset [ご飯少なめ]",
     "artist": "xarva / obj. laner",
     "md5": "2287d2c53d6d87df6364d68942a36f70",
     "sha256": "f2bfe08570f2e6b38536c00b0fe63c3906cce0e28e30c76ca053569b3b084eab"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "YOUR REALITY FLIP [INTENSE 7K]",
     "artist": "kdcysth after codesynth",
     "md5": "363519b2bec6e757cfd0e290ec1f8b9c",
     "sha256": "e67400a26b87baae15091a8ca42f52e877f33e68c50a0d47799aae4b0090b4b4"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "オカ研 -第四種接近遭遇-",
     "artist": "オカ研",
     "md5": "1b6b6d8d4e69e4ddd897608c2e53c22c",
     "sha256": "097ee2dae4d0b9a6555fc5c4bef21b9d6dcb9f64d7f1cfaa3bd2c19d34619585"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "サクライロフワリ [Emotion]",
     "artist": "sweet smeller / obj.siokaze",
     "md5": "d4e4979e333e28e0cd1bcbd3f3455fa4",
     "sha256": "c084ca0ac7842724ceb807cfc05352ee7ac2620cb66e946952b9a7bf16a1ee20"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "サクライロフワリ(桜絵巻)",
     "artist": "sweet smeller",
     "md5": "ecc9e5dec1dc93ad6fa741c4304b7530",
     "sha256": "db47f1137c36181d7b04327f6248507e804be253e6dab609a67e8d934725778d"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "ブラーブルー [ver.翠]",
     "artist": "Caerula",
     "md5": "f5b4dd26fbbacca74c341ed6d8e7f00c",
     "sha256": "872e0b8ae71ae90f21ade6b72eb4df174a7e904af5092392a1ad9be000bc92ea"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "りんご樹のならぶ村 [Gravity]",
     "artist": "Fairy Flair / obj:ぬか",
     "md5": "0d81e43fbbf92d0006f30e471a0d683d",
     "sha256": "4883c2a9d96a9ca773d5aa91144e04f904da291c9c92948c807fd4b1bf571800"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "風の塔 [G2]",
     "artist": "しも fw. hapi⇒ obj:goe",
     "md5": "51015ac1f392440e9f964334907c6451",
     "sha256": "cd3af06307de417cb17f0ee1f185e6e789a0838441a0ea2d8c441d3764ddfa83"
   },
   {
-    "level": "9",
+    "level": "9～",
     "title": "春爛漫～絶景OF四月～ [INTENSE 7K]",
     "artist": "(__)",
     "md5": "f9dc682ff047d9b4a1867817e6c2007b",
