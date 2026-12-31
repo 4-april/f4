@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="bmstable" content="header.json">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <meta name="googlebot" content="noindex, nofollow, noarchive">
+    <title>f4vorite 20270101</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-giJF6kkoNQ00vy+HMDP7azOuL0xtbfIcaT9wjKHr8RbDVddVHyTfAAsrekwKmP1" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ygbV9kiqUc6oa4msXn9868pTtWMgiQaeYH7/t7LECLbyPA2x65Kgf80OJFdroafW" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- CSSの図形だけで作った星空デコレーション -->
+    <div class="sky-decor" aria-hidden="true">
+        <svg class="sky-star sky-star--one" viewBox="0 0 100 100"><path d="M50 5 C57 5 60 22 65 29 C71 37 90 29 95 37 C100 45 82 54 79 62 C76 70 89 86 82 93 C75 100 59 84 50 84 C41 84 25 100 18 93 C11 86 24 70 21 62 C18 54 0 45 5 37 C10 29 29 37 35 29 C40 22 43 5 50 5 Z"/></svg>
+        <svg class="sky-star sky-star--two" viewBox="0 0 100 100"><path d="M50 5 C57 5 60 22 65 29 C71 37 90 29 95 37 C100 45 82 54 79 62 C76 70 89 86 82 93 C75 100 59 84 50 84 C41 84 25 100 18 93 C11 86 24 70 21 62 C18 54 0 45 5 37 C10 29 29 37 35 29 C40 22 43 5 50 5 Z"/></svg>
+        <svg class="sky-star sky-star--three" viewBox="0 0 100 100"><path d="M50 5 C57 5 60 22 65 29 C71 37 90 29 95 37 C100 45 82 54 79 62 C76 70 89 86 82 93 C75 100 59 84 50 84 C41 84 25 100 18 93 C11 86 24 70 21 62 C18 54 0 45 5 37 C10 29 29 37 35 29 C40 22 43 5 50 5 Z"/></svg>
+        <svg class="sky-star sky-star--four" viewBox="0 0 100 100"><path d="M50 5 C57 5 60 22 65 29 C71 37 90 29 95 37 C100 45 82 54 79 62 C76 70 89 86 82 93 C75 100 59 84 50 84 C41 84 25 100 18 93 C11 86 24 70 21 62 C18 54 0 45 5 37 C10 29 29 37 35 29 C40 22 43 5 50 5 Z"/></svg>
+        <svg class="sky-star sky-star--five" viewBox="0 0 100 100"><path d="M50 5 C57 5 60 22 65 29 C71 37 90 29 95 37 C100 45 82 54 79 62 C76 70 89 86 82 93 C75 100 59 84 50 84 C41 84 25 100 18 93 C11 86 24 70 21 62 C18 54 0 45 5 37 C10 29 29 37 35 29 C40 22 43 5 50 5 Z"/></svg>
+        <span class="sky-dot sky-dot--one"></span>
+        <span class="sky-dot sky-dot--two"></span>
+        <span class="sky-dot sky-dot--three"></span>
+        <span class="sky-dot sky-dot--four"></span>
+        <span class="sky-dot sky-dot--five"></span>
+        <span class="moon"></span>
+    </div>
+
+    <!-- 画面下部をゆっくり流れる、ふわふわの雲 -->
+    <div class="cloud-scene" aria-hidden="true">
+        <div class="cloud-band cloud-band--back">
+            <span class="cloud cloud--a"></span>
+            <span class="cloud cloud--b"></span>
+            <span class="cloud cloud--c"></span>
+            <span class="cloud cloud--d"></span>
+        </div>
+        <div class="cloud-band cloud-band--front">
+            <span class="cloud cloud--e"></span>
+            <span class="cloud cloud--f"></span>
+            <span class="cloud cloud--g"></span>
+        </div>
+    </div>
+
+    <div class="site-shell">
+        <header class="site-header">
+            <div class="brand-pill">
+                <svg class="brand-star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 5 C57 5 60 22 65 29 C71 37 90 29 95 37 C100 45 82 54 79 62 C76 70 89 86 82 93 C75 100 59 84 50 84 C41 84 25 100 18 93 C11 86 24 70 21 62 C18 54 0 45 5 37 C10 29 29 37 35 29 C40 22 43 5 50 5 Z"/></svg>
+                <span>f4vorite <span class="brand-date">20270101</span></span>
+                <span class="brand-sparkle" aria-hidden="true">✧</span>
+            </div>
+        </header>
+
+        <main class="content-wrap">
+            <section class="update-card" aria-label="更新情報">
+                <div class="update-icon" aria-hidden="true">✦</div>
+                <div class="update-copy">
+                    <p class="eyebrow">A LITTLE UPDATE</p>
+                    <p class="update-date">Update : 20270101</p>
+                    <p class="update-note">URLなし</p>
+                </div>
+                <span class="update-orbit" aria-hidden="true">✧</span>
+            </section>
+
+            <section class="table-card" aria-label="譜面リスト">
+                <div class="table-heading">
+                    <div>
+                        <p class="eyebrow">MUSIC COLLECTION</p>
+                        <h1>譜面リスト</h1>
+                    </div>
+                    <span class="heading-decoration" aria-hidden="true">☾ ✦</span>
+                </div>
+                <div id="table_status" class="table-status" role="status" aria-live="polite">星を集めています…</div>
+                <div class="table-wrap">
+                    <table class="table table-hover" id="table_int">
+                        <thead>
+                            <tr>
+                                <th scope="col">Level</th>
+                                <th scope="col">Title</th>
+                                <th scope="col">Artist</th>
+                                <th scope="col" class="hash-heading">sha256</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+                <div class="table-footer"><span>✧</span> have a dreamy day <span>✧</span></div>
+            </section>
+        </main>
+    </div>
+
+    <!-- 2000年代の個人サイト風・きらきらマウスストーカー -->
+    <div id="cursor-star" aria-hidden="true"><span></span></div>
+
+    <script>
+        $(function () {
+            var headerUrl = $("meta[name='bmstable']").attr("content");
+
+            $.getJSON(headerUrl)
+                .done(function (header) {
+                    $.getJSON(header.data_url)
+                        .done(function (information) {
+                            makeBMSTable(information, header.symbol || "");
+                        })
+                        .fail(function () {
+                            showTableError("譜面データを読み込めませんでした。header.json の data_url を確認してください。");
+                        });
+                })
+                .fail(function () {
+                    showTableError("header.json を読み込めませんでした。");
+                });
+        });
+
+        function showTableError(message) {
+            $("#table_status").text(message).addClass("is-error");
+        }
+
+        function makeBMSTable(info, mark) {
+            var table = $("#table_int").empty();
+            var thead = $("<thead>").appendTo(table);
+            var tbody = $("<tbody>").appendTo(table);
+            var headerRow = $("<tr>").appendTo(thead);
+
+            ["Level", "Title", "Artist", "sha256"].forEach(function (label, index) {
+                $("<th>")
+                    .attr("scope", "col")
+                    .toggleClass("hash-heading", index === 3)
+                    .text(label)
+                    .appendTo(headerRow);
+            });
+
+            var currentLevel = null;
+            var levelRow = null;
+            var levelCount = 0;
+
+            function finishLevel() {
+                if (levelRow) {
+                    levelRow.find("td").text(mark + currentLevel + "  (" + levelCount + "譜面)");
+                }
+            }
+
+            for (var i = 0; i < info.length; i++) {
+                var item = info[i];
+
+                if (currentLevel !== item.level) {
+                    finishLevel();
+                    currentLevel = item.level;
+                    levelCount = 0;
+                    levelRow = $("<tr>").addClass("level-row").appendTo(tbody);
+                    $("<td>").attr("colspan", 4).appendTo(levelRow);
+                }
+
+                var row = $("<tr>").addClass("song-row").appendTo(tbody);
+                $("<td>").addClass("level-cell").text(mark + currentLevel).appendTo(row);
+
+                var titleCell = $("<td>").addClass("title-cell").appendTo(row);
+                $("<a>")
+                    .attr({
+                        href: "https://bms-ir.org/new/song?songmd5=" + encodeURIComponent(item.md5 || ""),
+                        target: "_blank",
+                        rel: "noopener noreferrer"
+                    })
+                    .text(item.title || "")
+                    .appendTo(titleCell);
+
+                $("<td>").addClass("artist-cell").text(item.artist || "").appendTo(row);
+                $("<td>").addClass("hash-cell").text(item.sha256 || "").appendTo(row);
+                levelCount++;
+            }
+
+            finishLevel();
+            $("#table_status").text(info.length ? "" : "まだ譜面データがありません。").toggleClass("is-empty", !info.length);
+        }
+    </script>
+
+    <script>
+        (function () {
+            var canUseFinePointer = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+            var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+            var cursor = document.getElementById("cursor-star");
+
+            if (!canUseFinePointer || reduceMotion || !cursor) return;
+
+            document.body.classList.add("has-sparkle-cursor");
+            var lastX = -100;
+            var lastY = -100;
+
+            function moveCursor(x, y) {
+                cursor.style.transform = "translate3d(" + x + "px, " + y + "px, 0)";
+                cursor.classList.add("is-visible");
+            }
+
+            function addSparkle(x, y, burstIndex) {
+                var sparkle = document.createElement("span");
+                var variants = ["cross", "dot", "diamond"];
+                var variant = variants[Math.floor(Math.random() * variants.length)];
+                var driftX = (Math.random() - 0.5) * 54;
+                var driftY = -12 - Math.random() * 42;
+                var scale = 0.65 + Math.random() * 0.8;
+
+                sparkle.className = "trail-sparkle trail-sparkle--" + variant;
+                sparkle.style.left = x + "px";
+                sparkle.style.top = y + "px";
+                sparkle.style.setProperty("--drift-x", driftX + "px");
+                sparkle.style.setProperty("--drift-y", driftY + "px");
+                sparkle.style.setProperty("--sparkle-scale", scale);
+                if (burstIndex) sparkle.classList.add("trail-sparkle--burst");
+                document.body.appendChild(sparkle);
+                sparkle.addEventListener("animationend", function () { sparkle.remove(); }, { once: true });
+            }
+
+            document.addEventListener("pointermove", function (event) {
+                if (event.pointerType !== "mouse") return;
+                moveCursor(event.clientX, event.clientY);
+
+                var distance = Math.hypot(event.clientX - lastX, event.clientY - lastY);
+                if (distance > 17) {
+                    addSparkle(event.clientX, event.clientY, false);
+                    lastX = event.clientX;
+                    lastY = event.clientY;
+                }
+            }, { passive: true });
+
+            document.addEventListener("pointerdown", function (event) {
+                if (event.pointerType !== "mouse") return;
+                for (var i = 0; i < 5; i++) {
+                    var angle = (Math.PI * 2 * i) / 5;
+                    addSparkle(event.clientX + Math.cos(angle) * 10, event.clientY + Math.sin(angle) * 10, true);
+                }
+            }, { passive: true });
+
+            document.addEventListener("pointerleave", function () {
+                cursor.classList.remove("is-visible");
+            });
+        })();
+    </script>
+</body>
+</html>
