@@ -529,12 +529,12 @@ a:focus-visible {
     text-align: center;
 }
 
-/* sha256の値は元の文字サイズの約30% */
+/* sha256の値は元の文字サイズの約50% */
 #table_int .hash-cell {
     width: 12%;
     color: #a99ab4;
     font-family: Arial, sans-serif;
-    font-size: 30%;
+    font-size: 50%;
     line-height: 1.35;
     letter-spacing: 0;
     overflow-wrap: anywhere;
